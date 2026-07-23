@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objetivo Express - Motofrete e Entregas Rápidas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+        body {
+            background-color: #111;
+            color: #fff;
+            overflow-x: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+            border-bottom: 4px solid #f39c12;
+            padding: 20px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo-area h1 {
+            color: #f39c12;
+            font-size: 2.2rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .logo-area span {
+            color: #fff;
+            font-size: 1rem;
+            letter-spacing: 4px;
+            display: block;
+            margin-top: 5px;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.8rem;
+            color: #f39c12;
+            margin-bottom: 20px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            color: #ddd;
+            line-height: 1.6;
+        }
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            background-color: #25d366;
+            color: white;
+            padding: 18px 35px;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+        }
+        .btn-whatsapp:hover {
+            transform: translateY(-3px);
+            background-color: #20ba5a;
+            box-shadow: 0 12px 25px rgba(37, 211, 102, 0.6);
+        }
+        .btn-whatsapp i {
+            margin-right: 12px;
+            font-size: 1.6rem;
+        }
+        .features {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: #fff;
+            margin-bottom: 50px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+        .section-title span {
+            color: #f39c12;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .feature-card {
+            background: #1a1a1a;
+            border: 2px solid #333;
+            border-radius: 12px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover {
+            border-color: #f39c12;
+            transform: translateY(-5px);
+        }
+        .feature-card i {
+            font-size: 3rem;
+            color: #f39c12;
+            margin-bottom: 20px;
+        }
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: #fff;
+        }
+        .feature-card p {
+            color: #aaa;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        .cta-footer {
+            background-color: #f39c12;
+            color: #111;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .cta-footer h2 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+        }
+        .cta-footer p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+        .btn-whatsapp-dark {
+            display: inline-flex;
+            align-items: center;
+            background-color: #111;
+            color: #fff;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+        .btn-whatsapp-dark:hover {
+            background-color: #25d366;
+            color: #fff;
+        }
+        .btn-whatsapp-dark i {
+            margin-right: 10px;
+            color: #25d366;
+        }
+        .btn-whatsapp-dark:hover i {
+            color: #fff;
+        }
+        footer {
+            background-color: #080808;
+            color: #666;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>Objetivo Express</h1>
+            <span>MotoFrete & Entregas Rápidas</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Rapidez, Segurança e Confiança</h2>
+        <p>Sua entrega é a nossa missão! Atendimento regional ágil para documentos, pequenas cargas, encomendas e comércios com total profissionalismo e pontualidade.</p>
+        <a href="https://wa.me/5511944912805?text=Olá%20Vinicius,%20vim%20pelo%20site%20e%20preciso%20de%20um%20motofrete!" class="btn-whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i> Chamar no WhatsApp (11) 94491-2805
+        </a>
+    </section>
+
+    <section class="features">
+        <h2 class="section-title">Por que escolher a <span>Objetivo Express</span>?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-bolt"></i>
+                <h3>Entregas Rápidas</h3>
+                <p>Agilidade e compromisso com o prazo para que sua encomenda chegue no menor tempo possível.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Segurança Total</h3>
+                <p>Cuidado redobrado com o seu pacote, documento ou produto do ponto de coleta até o destino final.</p>
+            </div>
+            <div class="file-card feature-card">
+                <i class="fas fa-box-open"></i>
+                <h3>Coletas e Entregas</h3>
+                <p>Solução completa para comércios, lojas e particulares que precisam de logística eficiente.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-map-marked-alt"></i>
+                <h3>Atendimento Regional</h3>
+                <p>Cobertura dedicada e conhecimento total das rotas para maior eficiência nas entregas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-footer">
+        <h2>Precisa de um motofrete agora?</h2>
+        <p>Fale diretamente com o Vinicius e solicite seu orçamento imediato!</p>
+        <a href="https://wa.me/5511944912805?text=Olá%20Vinicius,%20preciso%20de%20uma%20entrega%20urgente!" class="btn-whatsapp-dark" target="_blank">
+            <i class="fab fa-whatsapp"></i> Chamar Vinicius no WhatsApp
+        </a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Objetivo Express - Todos os direitos reservados. | Rapidez • Segurança • Confiança</p>
+    </footer>
+</body>
+</html>
